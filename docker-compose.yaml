@@ -8,6 +8,8 @@ services:
     environment:
       # Uncomment the API key for your LLM provider:
       - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - CODEX_LB_API_KEY=${CODEX_LB_API_KEY:-}
+      - MODEL=${MODEL:-codex-lb}
       # - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
       # - GEMINI_API_KEY=${GEMINI_API_KEY:-}
       # - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID:-}
